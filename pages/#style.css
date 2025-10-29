@@ -1,0 +1,28 @@
+/*.
+target All paragraphs .
+*/
+
+P.{
+  color: red
+}
+
+.special.{
+    color: green
+}
+
+#special {
+  color: red
+}
+/*تنسيق اساس الصفحة */
+body{
+  font-family: arial,sans-serif;
+  background-color: #f4f4f4;
+  margin: 0; 
+  padding: 0;
+  text-align: center;/*
+  header*/
+                                      { 
+  /*تنسيق للعنون الرئيسي*/
+  header{
+   background-color: #333; 
+                                          
